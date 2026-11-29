@@ -64,7 +64,7 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 | ✅ **Checklist** | Every topic as a tick-list you can filter and export to Markdown |
 | 🔎 **Search** | One search across all topics, your notes and the Study Hub, acronyms included |
 | 📱 **Any device** | Works on desktop, tablet and phone. Moves your data between devices with a one-time QR code |
-| 🎮 **Game mode** | *Think Like a Security Leader*: climb from practitioner to CISO through decision scenarios with technician traps, an adaptive sprint, sequencing puzzles, branching crisis simulations, a board-meeting boss, speed rounds, daily quests and badges |
+| 🎮 **Game mode** | *Think Like a Security Leader*: climb from practitioner to CISO, unlocking a new rank character at each step, through decision scenarios with technician traps, an adaptive sprint, sequencing puzzles, branching crisis simulations, a board-meeting boss, speed rounds, daily quests and badges |
 | 📖 **Story campaign** | *Aegis Global: The First 90 Days*: live through one organization's incidents as its new CISO, with episodes, consequences that carry over, hidden risks to uncover and a debrief for every episode |
 | 🔒 **Private** | No account. Your study data never leaves your browser unless you send it |
 
@@ -300,6 +300,7 @@ The CISSP doesn't reward the most technical answer. It rewards the decision a se
 ### Contents of this section
 - [Four tabs: Dashboard, Gamification Mode, Story Campaign Mode, Profile](#four-tabs-dashboard-gamification-mode-story-campaign-mode-profile) ✨ **new**
 - [The leadership journey (ranks and unlocks)](#the-leadership-journey-ranks-and-unlocks)
+- [Rank characters](#rank-characters) 🎭 **new**
 - [Dashboard](#dashboard)
 - [Gamification Mode overview](#gamification-mode-overview)
 - [CISSP Story Campaign: Aegis Global](#cissp-story-campaign-aegis-global-the-first-90-days) 📖 **new**
@@ -327,9 +328,9 @@ Game mode has two ways to play, and one place to see how you're doing in both:
 | 📖 **Story Campaign Mode** | The [CISSP Story Campaign](#cissp-story-campaign-aegis-global-the-first-90-days): one organization, one season, one decision at a time. |
 | 🧠 **Profile** | Your rank, **XP from each mode**, the **unlock roadmap**, achievements, badges and your CISSP mindset. |
 
-**A rank bar** sits above the tabs on every Game mode page. It shows your rank, your XP, how much came from each mode, and **what the next rank unlocks**. The shield, briefing streak 🔥 and badge count sit next to it.
+**A rank bar** sits above the tabs on every Game mode page. It shows your rank, your XP, how much came from each mode, and **what the next rank unlocks**. The shield, briefing streak 🔥 and badge count sit next to it, and **your rank character** sits at the far right (select it to open your Profile).
 
-<img src="docs/images/game/rankbar.webp" alt="The rank bar: rank, XP bar, Gamification and Story Campaign XP, the next unlock, shield, streak and badges" width="100%">
+<img src="docs/images/game/rankbar.webp" alt="The rank bar: rank emblem, XP bar, Gamification and Story Campaign XP, the next unlock, shield, streak, badges and the rank character" width="100%">
 
 **Both modes earn XP for the same rank**, and every rank unlocks content in both. Quick play in Gamification Mode gets you to the next story episode faster, and the story earns XP towards the Adaptive Sprint and the Board Room.
 
@@ -344,9 +345,43 @@ You start as a practitioner who thinks technically. Each rank changes the questi
 | 🥇 **Security Manager** | 700 | *"What should happen FIRST?"* | Level 3 scenarios, Breach at the Vendor | Episodes 8–9 (the *72 Hours* boss battle and the Board) |
 | 👑 **CISO** | 1,500 | *"What is BEST for the organisation?"* | Level 4 scenarios and the **Board Room** | Episode 15, *Green Doesn't Mean Secure* |
 
-Story episodes also need the episode before them finished. When you reach a new rank, a promotion screen shows your new emblem, the question that rank asks and **everything it just unlocked**. Anything still locked shows the rank it needs, the XP you still need, and buttons to earn it in either mode.
+Story episodes also need the episode before them finished. When you reach a new rank, a promotion screen shows your new emblem **and your new character**, the question that rank asks and **everything it just unlocked**. Anything still locked shows the rank it needs, the XP you still need, and buttons to earn it in either mode.
 
 <img src="docs/images/game/locked-board.webp" alt="The Board Room locked: the rank it needs, the XP still to go and where to earn it" width="100%">
+
+### Rank characters
+
+Every rank comes with its own **character**: a faceless cyber operative in a glossy helmet, lit like a studio portrait inside a neon ring in the rank's colour. Each rank has a different helmet and outfit, from a hooded first responder to a CISO in a pinstripe suit. Characters sit **opposite the rank's shield emblem** wherever your rank appears.
+
+<img src="docs/images/game/characters.webp" alt="The four rank characters: The First Responder, The Risk Architect, The Incident Commander and The Boardroom Sovereign" width="100%">
+
+| Rank | Character | Ring | Look | Built for |
+|---|---|---|---|---|
+| 🥉 **Security Practitioner** (0 XP) | **The First Responder** · *Cyber Operator* | 🟢 Emerald | Band visor with ear discs and a chin plate, high-collar tactical jacket | Hands-on defence: the Daily Briefing, Term Blitz and surviving *Ransomware Friday* |
+| 🥈 **Security Advisor** (250 XP) | **The Risk Architect** · *Cyber Strategist* | 🟠 Amber | Oval faceplate with bronze trim, cream blazer over a black shirt | Trade-offs and compensating controls: the Adaptive Sprint and *The Unpatchable System* |
+| 🥇 **Security Manager** (700 XP) | **The Incident Commander** · *Cyber Tactician* | 🔵 Cyan | Segmented visor with comms modules, charcoal suit, white shirt and tie | Leading people, vendors and playbooks under pressure: *Breach at the Vendor* and the *72 Hours* boss battle |
+| 👑 **CISO** (1,500 XP) | **The Boardroom Sovereign** · *Chief Cyber Sentinel* | 🟡 Gold | Shield-shaped visor with gold trim and a crest, black pinstripe suit, gold pocket square | Board-level decisions: the **Board Room** final boss and *Green Doesn't Mean Secure* |
+
+**Locked characters** show as dark silhouettes with a dashed ring and a lock until you reach their rank, so you can see who's coming next:
+
+<img src="docs/images/game/characters-locked.webp" alt="All four characters locked: dark silhouettes with dashed rings and a lock" width="100%">
+
+**Where you'll see them**
+
+- **Rank bar:** your character at the far right of every Game mode page, opposite your shield.
+- **Profile:** a larger character on the right of your rank card, with its name and role.
+- **Unlock roadmap:** each rank's character in the corner of its card, as a silhouette until you unlock it.
+- **The leadership journey:** shield on the left and character on the right of every rank.
+- **Promotion screen:** your new shield and character side by side, the character appearing from its silhouette.
+
+<img src="docs/images/game/ladder.webp" alt="The leadership journey: each rank's shield on the left and its character on the right, with the CISO still locked" width="100%">
+
+<p align="center">
+  <img src="docs/images/game/promotion.webp" alt="Promotion to Security Advisor: the new shield and The Risk Architect side by side, with everything just unlocked" width="48%">
+  <img src="docs/images/game/phone-profile-rank.webp" alt="The Profile rank card on a phone: shield, The Incident Commander and the rank details" width="40%">
+</p>
+
+The characters are drawn in code (no image downloads), so they stay sharp from a small thumbnail to the promotion screen, work offline and respect *reduce motion*.
 
 ### Dashboard
 
@@ -385,7 +420,7 @@ The first sub-tab of Gamification Mode. The sub-tabs for every mode sit undernea
 
 - **Introduction** with *Start today's briefing* (or *Enter the Arena*) and the **Mistake Vault**.
 - **Modes:** a card for each mode, with what it trains and your progress, best score or lock.
-- **The leadership journey:** the four ranks as a ladder, with your current rank highlighted and the XP to go for the next ones.
+- **The leadership journey:** the four ranks as a ladder, each with its shield and [character](#rank-characters), your current rank highlighted and the XP to go for the next ones.
 - **The decision hierarchy:** a reasoning framework for scenarios where several answers look right. Work down the list:
   1. Protect human life and safety
   2. Follow law, regulation and ethics
@@ -878,13 +913,13 @@ Win the board's confidence with the real CISSP mindset: technical knowledge, plu
 
 Your rank and progress across **both** modes, and, instead of only "74% in Domain 1", **how you think**.
 
-<img src="docs/images/game/profile-xp.webp" alt="Profile: rank card and XP by mode" width="100%">
+<img src="docs/images/game/profile-xp.webp" alt="Profile: rank card with the shield and The Incident Commander, and XP by mode" width="100%">
 
-- **Rank card:** your rank, XP, days played and best streak.
+- **Rank card:** your rank's shield on the left, your [rank character](#rank-characters) on the right, and your rank, XP, days played and best streak.
 - **XP by mode:** how much of your XP came from Gamification Mode and how much from Story Campaign Mode.
-- **Unlock roadmap:** each rank with what it opens in both modes, ✓ for what you have and 🔒 for what's next, with a progress bar to your next rank.
+- **Unlock roadmap:** each rank with its character and what it opens in both modes, ✓ for what you have and 🔒 for what's next, with a progress bar to your next rank. Characters you haven't reached yet show as silhouettes.
 
-<img src="docs/images/game/profile-roadmap.webp" alt="Unlock roadmap: each rank with what it unlocks in Gamification Mode and Story Campaign Mode" width="100%">
+<img src="docs/images/game/profile-roadmap.webp" alt="Unlock roadmap: each rank with its character and what it unlocks in Gamification Mode and Story Campaign Mode, with the CISO character locked" width="100%">
 
 - **Campaign achievements:** one for each episode, earned with a high enough score.
 - **Confidence calibration:** how often you're right when you're *Sure*, *Think so* or *Guessing*.
@@ -999,7 +1034,7 @@ Your rank and progress across **both** modes, and, instead of only "74% in Domai
 
 **In total:** 15 level-1, 18 level-2, 13 level-3 and 7 level-4 scenarios: 40 BEST, 9 FIRST, 3 MOST and 1 LEAST, 21 of them with technician traps. Plus **12 sequencing puzzles**, **3 crisis simulations** and the **Board Meeting** boss (6 board questions), all described above.
 
-**The CISSP Story Campaign:** Season 1, *The First 90 Days*, is complete: **18 playable episodes with 396 decisions** (choice, multi-select, investigation cards, ordering and matching), 57 hidden risks, 14 departments, 12 characters and 18 policies, ending with the finale, *Secure by Design*. Next up: **CISO Command Mode** (coming soon).
+**The CISSP Story Campaign:** Season 1, *The First 90 Days*, is complete: **18 playable episodes with 396 decisions** (choice, multi-select, investigation cards, ordering and matching), 57 hidden risks, 14 departments, 12 characters and 18 policies, ending with the finale, *Secure by Design*. Plus **four rank characters** to unlock, one per rank. Next up: **CISO Command Mode** (coming soon).
 
 ### Game mode on your phone
 
