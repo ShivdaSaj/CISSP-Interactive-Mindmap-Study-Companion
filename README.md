@@ -1034,7 +1034,7 @@ Sources: [ISC2 CISSP Certification Exam Outline](https://www.isc2.org/certificat
 
 ## Code of ethics and copyright
 
-This portal is **open source and non-commercial**. Its sole purpose is to help professionals prepare for the CISSP certification and strengthen their knowledge of each domain, for upskilling, for their work or for certification.
+This portal is **free, openly shared and non-commercial**. Its sole purpose is to help professionals prepare for the CISSP certification and strengthen their knowledge of each domain, for upskilling, for their work or for certification.
 
 - 🎯 **Free for learning:** please don't sell it, put it behind a paywall or present it as a paid product.
 - ⚖️ **Guided by the ISC2 Code of Ethics:** use what you learn honourably, honestly, responsibly and legally.

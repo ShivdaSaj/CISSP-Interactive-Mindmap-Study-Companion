@@ -21,7 +21,7 @@ This code explains what this project is for, how it should be used, and what we 
 
 ## 1. Purpose of the portal
 
-The CISSP Interactive Mindmap & Study Companion is an **open-source, non-commercial** learning tool. Its **sole purpose** is to:
+The CISSP Interactive Mindmap & Study Companion is a **free and openly shared, non-commercial** learning tool. Its **sole purpose** is to:
 
 1. **Help professionals prepare for the CISSP certification** with mindmaps, a Study Hub, flashcards, practice tests, a study plan and Game mode.
 2. **Help them deepen and refresh their knowledge in each CISSP domain**, for continuous upskilling, for their professional role, or for certification, whether or not they are sitting the exam.
@@ -79,9 +79,9 @@ Protecting the value of the certification protects everyone who holds it.
 - **Use the portal responsibly.** Don't attempt to attack, overload, scrape at scale, probe or bypass the security of the live site.
 - **Report vulnerabilities responsibly.** If you find a security issue in the portal, please report it privately to the maintainer (through GitHub's private vulnerability reporting, if enabled, or by opening an issue that asks for a private contact without giving details). Don't disclose it publicly until it has been fixed.
 
-## 7. Open-source best practice
+## 7. Sharing and contribution best practice
 
-When you use, share, adapt or contribute to this project, please follow standard open-source practice:
+When you use, share, adapt or contribute to this project, please follow these standard practices:
 
 - **Keep the notice.** Keep the copyright notice (Copyright (c) 2026 Sajin Shivdas) with any screenshot, excerpt or content you share or adapt with permission.
 - **Give credit.** When you share the portal, its screenshots or adapted content, credit **"CISSP Interactive Mindmap & Study Companion by Sajin Shivdas"** and link to the repository or the live site.
@@ -120,4 +120,4 @@ This code may be updated as the project grows. The latest version is always the 
 
 ---
 
-<sub>This code draws on the ISC2 Code of Ethics canons and common open-source community guidelines. CISSP is a registered certification mark of ISC2, Inc. This project is an independent study aid and is not affiliated with or endorsed by ISC2. Copyright (c) 2026 Sajin Shivdas. All rights reserved. See [LICENSE](LICENSE).</sub>
+<sub>This code draws on the ISC2 Code of Ethics canons and common community guidelines for openly shared projects. CISSP is a registered certification mark of ISC2, Inc. This project is an independent study aid and is not affiliated with or endorsed by ISC2. Copyright (c) 2026 Sajin Shivdas. All rights reserved. See [LICENSE](LICENSE).</sub>
