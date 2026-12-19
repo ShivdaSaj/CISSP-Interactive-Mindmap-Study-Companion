@@ -61,7 +61,7 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 |---|---|
 | 🧠 **Mindmaps** | 11 interactive mindmaps covering all 8 CISSP domains, plus memorisation techniques and threats & countermeasures: **5,700+ topics** in all |
 | 🔥 **Progress** | Mark every topic *not started / in progress / completed*, and see it as a heat-map on the map |
-| 📚 **Study Hub** | Key concepts, key terms, key areas, practice tests and resources for every domain |
+| 📚 **Study Hub** | Key concepts, key terms, key areas, practice tests, the official exam outline (current and 2027) and resources for every domain |
 | 🃏 **Flashcards** | Flip cards and 10-question quizzes with spaced repetition |
 | 📅 **Study plan** | Exam countdown, daily focus, pace, projected finish date and a weighted readiness score |
 | 📝 **Your own material** | Markdown notes, reference links and images on any topic, plus bookmarks |
@@ -95,7 +95,7 @@ Each domain has its own page with:
 - a header showing the domain's progress ring
 - buttons for the **domain checklist**, **practice tests** and **flashcards**
 - a card for each of the domain's mindmaps, with its own progress bar
-- the **Study Hub**: everything else you need for that domain, in six tabs
+- the **Study Hub**: everything else you need for that domain, in seven tabs
 
 | Tab | What's in it |
 |---|---|
@@ -104,6 +104,7 @@ Each domain has its own page with:
 | **Key Areas** | A nested outline of the areas you need to know |
 | **Practice Tests** | Practice sets with two modes, plus a full mock assessment covering all 8 domains:<br>**Practice Mode:** feedback after every answer<br>**Assessment Mode:** exam conditions, with a score at the end |
 | **Flashcards** | In-page flip cards and quizzes built from the domain's concepts and terms (see below) |
+| **Exam Outline** | The official CISSP exam outline for the domain, in two sub-tabs:<br>**Current outline:** every objective and topic from ISC2's outline effective 15 April 2024, with how AI security fits the domain. Search to filter.<br>**Updated outline:** the domain's title and weight from 15 April 2027 and ISC2's overview of what changes. It opens first if your exam date is on or after that day.<br>Both link to the official ISC2 pages and PDFs, which take precedence. |
 | **Resources** | Recommended books (with chapter references), videos, credits, and mindmap downloads as full-screen viewer, PDF or JPG |
 
 **Recall mode:** in Key Concepts and Key Terms, this hides the definitions so you can test yourself, then reveal them one at a time.
