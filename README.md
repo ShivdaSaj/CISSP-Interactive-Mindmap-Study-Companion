@@ -6,6 +6,9 @@
 
 No sign-up and no account. Everything you add stays in your own browser.
 
+> [!IMPORTANT]
+> **Exam outline disclaimer.** The mindmaps, study plan and readiness score follow the **CISSP exam outline effective 15 April 2024** ([current outline and weights](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)). From **15 April 2027**, ISC2 uses an updated outline with new domain weights ([2027 CISSP exam outline update](https://www.isc2.org/Insights/2026/11/cissp-exam-outline-update)). If your exam date is on or after 15 April 2027, the site shows a pop-up comparing the two. See [CISSP exam outline changes in 2027](#cissp-exam-outline-changes-in-2027).
+
 <img src="docs/media/tour.webp" alt="A quick tour: pick a domain, open the Study Hub, explore a mindmap, check the dashboard and start Game mode" width="100%">
 
 <sub>All the animations on this page are short recordings of the live site.</sub>
@@ -39,6 +42,7 @@ The 21-slide visual walkthrough shows every feature in dark and light mode, incl
 - [Dark and light themes](#dark-and-light-themes)
 - [On your phone](#on-your-phone)
 - [Keyboard shortcuts](#keyboard-shortcuts)
+- [CISSP exam outline changes in 2027](#cissp-exam-outline-changes-in-2027)
 - [Privacy](#privacy)
 - [Tips for using it well](#tips-for-using-it-well)
 - [Feedback](#feedback)
@@ -963,6 +967,28 @@ Press <kbd>?</kbd> anywhere to see them.
 | **Flashcards** | <kbd>Space</kbd>, then <kbd>1</kbd> / <kbd>2</kbd> | Flip, then "review again" / "I knew it" |
 | **Quiz** | <kbd>1</kbd>–<kbd>4</kbd>, <kbd>Enter</kbd> | Pick an answer, next question |
 | **Game mode** | <kbd>A</kbd>–<kbd>D</kbd> or <kbd>1</kbd>–<kbd>4</kbd>, <kbd>Enter</kbd> | Answer, next question (see [Game keyboard shortcuts](#game-keyboard-shortcuts)) |
+
+---
+
+## CISSP exam outline changes in 2027
+
+The site follows the CISSP exam outline effective **15 April 2024**. ISC2 announced an updated outline that takes effect on **15 April 2027**. Exams taken before that date use the current outline; exams on or after it use the new one.
+
+- **A disclaimer** on the home page and the Dashboard links to both outlines, with a **Compare weights** button.
+- **A pop-up** appears when you set an exam date on or after 15 April 2027. It repeats the disclaimer, compares the weights this site uses with the 2027 weights, and summarises what changes in each domain. It's shown once for each exam date, and the **2027 exam outline applies** tag under your exam date opens it again.
+
+| Domain | This site (2024 outline) | From 15 April 2027 | Change |
+|---|---:|---:|---:|
+| 1. Security and Risk Management → **Security Governance and Risk Management** | 16% | 13.6% | −2.4 |
+| 2. Asset Security | 10% | 12% | +2.0 |
+| 3. Security Architecture and Engineering | 13% | 12.8% | −0.2 |
+| 4. Communication and Network Security | 13% | 12.8% | −0.2 |
+| 5. Identity and Access Management (IAM) | 13% | 13.6% | +0.6 |
+| 6. Security Assessment and Testing | 12% | 11.2% | −0.8 |
+| 7. Security Operations | 13% | 12.8% | −0.2 |
+| 8. Software Development Security | 10% | 11.2% | +1.2 |
+
+Sources: [ISC2 CISSP Certification Exam Outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) and [ISC2: 2027 CISSP Exam Outline Update](https://www.isc2.org/Insights/2026/11/cissp-exam-outline-update) (24 November 2026). The official ISC2 pages take precedence over this summary.
 
 ---
 
