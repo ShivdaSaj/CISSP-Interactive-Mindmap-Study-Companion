@@ -47,7 +47,7 @@ The 21-slide visual walkthrough shows every feature in dark and light mode, incl
 - [CISSP exam outline changes in 2027](#cissp-exam-outline-changes-in-2027)
 - [Privacy](#privacy)
 - [Tips for using it well](#tips-for-using-it-well)
-- [Code of ethics and licence](#code-of-ethics-and-licence)
+- [Code of ethics and copyright](#code-of-ethics-and-copyright)
 - [Feedback](#feedback)
 
 ---
@@ -1032,7 +1032,7 @@ Sources: [ISC2 CISSP Certification Exam Outline](https://www.isc2.org/certificat
 
 ---
 
-## Code of ethics and licence
+## Code of ethics and copyright
 
 This portal is **open source and non-commercial**. Its sole purpose is to help professionals prepare for the CISSP certification and strengthen their knowledge of each domain, for upskilling, for their work or for certification.
 
@@ -1042,7 +1042,7 @@ This portal is **open source and non-commercial**. Its sole purpose is to help p
 - 📚 **ISC2's official materials always take precedence.** This is an independent study aid.
 - 🤝 **Keep the notices and give credit** when you share or adapt it.
 
-Read the full **[Code of Ethics and Conduct](CODE_OF_CONDUCT.md)**. Released under the **[MIT License](LICENSE)** · © 2026 Sajin Shivdas.
+Read the full **[Code of Ethics and Conduct](CODE_OF_CONDUCT.md)**. **Copyright (c) 2026 Sajin Shivdas.** All rights reserved, see **[LICENSE](LICENSE)**.
 
 ---
 

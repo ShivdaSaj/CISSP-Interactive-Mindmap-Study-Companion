@@ -9,13 +9,13 @@ This code explains what this project is for, how it should be used, and what we 
 | | Key point |
 |---|---|
 | 🎯 | **One purpose:** to help professionals prepare for the CISSP certification and strengthen their knowledge of each CISSP domain, for upskilling, for their work or for certification. |
-| 🌐 | **Open source and free.** The project is shared openly under the [MIT License](LICENSE), © Sajin Shivdas. |
+| 🌐 | **Open and free.** The project is shared openly and free of charge for learning. Copyright (c) 2026 Sajin Shivdas, see [LICENSE](LICENSE). |
 | 🚫💰 | **Non-commercial by intent.** It is offered free for learning. Please don't sell it, put it behind a paywall, or present it as a paid product or service. |
 | ⚖️ | **Guided by the ISC2 Code of Ethics.** Use it the way a CISSP would act: honourably, honestly, responsibly and legally. |
 | 📝 | **Exam integrity comes first.** No brain dumps, and never share or ask for real exam questions. |
 | 📚 | **A study aid, not an official source.** ISC2's official outline and materials always take precedence. Not affiliated with or endorsed by ISC2. |
 | 🔒 | **Privacy by design.** Your study data stays in your own browser. Respect other people's privacy too. |
-| 🤝 | **Credit and respect.** Keep the copyright and licence notice, credit the project when you share it, and be respectful in every interaction. |
+| 🤝 | **Credit and respect.** Keep the copyright notice, credit the project when you share it, and be respectful in every interaction. |
 
 ---
 
@@ -37,7 +37,7 @@ This project is shared free of charge for the benefit of the security community.
 - **Don't misrepresent it.** Don't present it, or a copy of it, as your own product, as an official ISC2 resource, or as a commercial offering.
 - **Ask first.** If you'd like to use it in a training programme, at work or in any setting where money changes hands, please [open an issue](https://github.com/ShivdaSaj/CISSP-Interactive-Mindmap-Study-Companion/issues) and ask.
 
-> **A note on the licence.** The repository is released under the [MIT License](LICENSE), which is a permissive open-source licence. The non-commercial terms in this code are the author's **stated intent and request to the community**, and the standard of conduct we expect. Where this code and the licence text differ on legal rights, the licence text governs.
+> **Copyright.** The project and its content are Copyright (c) 2026 Sajin Shivdas, all rights reserved (see [LICENSE](LICENSE)). Use for personal, non-commercial study is welcome. Any other use, including commercial use or republishing the content, needs the author's permission.
 
 ## 3. Ethical use, guided by the ISC2 Code of Ethics
 
@@ -70,7 +70,7 @@ Protecting the value of the certification protects everyone who holds it.
 - The portal is an **independent study aid**. It is **not affiliated with, sponsored by or endorsed by ISC2**.
 - Content follows the **CISSP exam outline effective 15 April 2024**, with notes on the **updated outline effective 15 April 2027**. ISC2's [official exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) and official materials **always take precedence**.
 - Study content can contain mistakes or fall out of date. Check important points against official sources, and please report errors so everyone benefits.
-- The portal is provided **"as is", without warranty** of any kind, as set out in the [MIT License](LICENSE). It does not guarantee any exam result.
+- The portal is provided **"as is", without warranty** of any kind. The author is not liable for any loss or damage arising from its use, and it does not guarantee any exam result.
 
 ## 6. Privacy and security
 
@@ -83,13 +83,13 @@ Protecting the value of the certification protects everyone who holds it.
 
 When you use, share, adapt or contribute to this project, please follow standard open-source practice:
 
-- **Keep the notices.** Keep the copyright notice (© Sajin Shivdas) and the MIT License text in every copy or substantial portion, as the licence requires.
+- **Keep the notice.** Keep the copyright notice (Copyright (c) 2026 Sajin Shivdas) with any screenshot, excerpt or content you share or adapt with permission.
 - **Give credit.** When you share the portal, its screenshots or adapted content, credit **"CISSP Interactive Mindmap & Study Companion by Sajin Shivdas"** and link to the repository or the live site.
 - **Make changes clear.** If you adapt the content, say that it has been modified, and don't imply that the original author endorses your version.
-- **Respect trademarks.** The MIT License doesn't grant rights to trademarks. *CISSP* and *ISC2* are marks of ISC2, Inc. Don't use them, or this project's name and logo, in a way that suggests official status or endorsement.
+- **Respect trademarks.** *CISSP* and *ISC2* are marks of ISC2, Inc. Don't use them, or this project's name and logo, in a way that suggests official status or endorsement.
 - **Respect third-party content.** Books, videos, links and other references in the portal belong to their owners. Follow their own licences and terms.
 - **Contribute constructively.** Use [issues](https://github.com/ShivdaSaj/CISSP-Interactive-Mindmap-Study-Companion/issues) for corrections, suggestions and ideas. Search before opening a new one, explain the problem clearly, and cite official sources for content corrections.
-- **Contribute only what you may share.** Only submit content you wrote yourself or have the right to share under the MIT License, and never submit exam content (see section 4).
+- **Contribute only what you may share.** Only submit content you wrote yourself or have the right to share, on the understanding that the maintainer may include it in the project, and never submit exam content (see section 4).
 
 ## 8. Community standards
 
@@ -120,4 +120,4 @@ This code may be updated as the project grows. The latest version is always the 
 
 ---
 
-<sub>This code draws on the ISC2 Code of Ethics canons and common open-source community guidelines. CISSP is a registered certification mark of ISC2, Inc. This project is an independent study aid and is not affiliated with or endorsed by ISC2. Released under the [MIT License](LICENSE) · © 2026 Sajin Shivdas.</sub>
+<sub>This code draws on the ISC2 Code of Ethics canons and common open-source community guidelines. CISSP is a registered certification mark of ISC2, Inc. This project is an independent study aid and is not affiliated with or endorsed by ISC2. Copyright (c) 2026 Sajin Shivdas. All rights reserved. See [LICENSE](LICENSE).</sub>
