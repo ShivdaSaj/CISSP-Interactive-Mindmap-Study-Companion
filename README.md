@@ -47,6 +47,7 @@ The 21-slide visual walkthrough shows every feature in dark and light mode, incl
 - [CISSP exam outline changes in 2027](#cissp-exam-outline-changes-in-2027)
 - [Privacy](#privacy)
 - [Tips for using it well](#tips-for-using-it-well)
+- [Code of ethics and licence](#code-of-ethics-and-licence)
 - [Feedback](#feedback)
 
 ---
@@ -1028,6 +1029,20 @@ Sources: [ISC2 CISSP Certification Exam Outline](https://www.isc2.org/certificat
 7. **Back up or send your data to your phone** so you can revise anywhere.
 8. **Do the Daily Briefing every day** in Game mode. Five minutes keeps your shield up, your streak alive and your weak spots coming back until you've fixed them.
 9. **Read why the wrong answers tempt you.** In the Decision Arena, the explanation for each wrong option teaches the CISSP mindset faster than the right answer alone.
+
+---
+
+## Code of ethics and licence
+
+This portal is **open source and non-commercial**. Its sole purpose is to help professionals prepare for the CISSP certification and strengthen their knowledge of each domain, for upskilling, for their work or for certification.
+
+- 🎯 **Free for learning:** please don't sell it, put it behind a paywall or present it as a paid product.
+- ⚖️ **Guided by the ISC2 Code of Ethics:** use what you learn honourably, honestly, responsibly and legally.
+- 📝 **Exam integrity:** no brain dumps, and never share or ask for real exam questions.
+- 📚 **ISC2's official materials always take precedence.** This is an independent study aid.
+- 🤝 **Keep the notices and give credit** when you share or adapt it.
+
+Read the full **[Code of Ethics and Conduct](CODE_OF_CONDUCT.md)**. Released under the **[MIT License](LICENSE)** · © 2026 Sajin Shivdas.
 
 ---
 
