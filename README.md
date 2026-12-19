@@ -1,4 +1,6 @@
-# CISSP Interactive Mindmap & Study Companion
+<p align="center"><img src="docs/logo.svg" alt="CISSP Mindmap logo" width="120" height="120"></p>
+
+<h1 align="center">CISSP Interactive Mindmap & Study Companion</h1>
 
 **An interactive study companion for the CISSP exam.** Explore every domain as a zoomable mindmap, track what you've covered, keep your own notes next to every topic, drill flashcards, take practice tests, follow a study plan that counts down to your exam date, and **level up in Game mode**, where you practise the decisions a security leader makes, from practitioner all the way to CISO, including the new **CISSP Story Campaign**: your first 90 days as CISO of a fictional company.
 
