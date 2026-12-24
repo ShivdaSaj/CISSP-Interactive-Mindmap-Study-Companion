@@ -101,7 +101,7 @@ Each domain has its own page with:
 - a header showing the domain's progress ring
 - buttons for the **domain checklist**, **practice tests** and **flashcards**
 - a card for each of the domain's mindmaps, with its own progress bar
-- the **Study Hub**: everything else you need for that domain, in seven tabs
+- the **Study Hub**: everything else you need for that domain, in eight tabs
 
 | Tab | What's in it |
 |---|---|
@@ -111,6 +111,7 @@ Each domain has its own page with:
 | **Practice Tests** | Practice sets with two modes, plus a full mock assessment covering all 8 domains:<br>**Practice Mode:** feedback after every answer<br>**Assessment Mode:** exam conditions, with a score at the end |
 | **Flashcards** | In-page flip cards and quizzes built from the domain's concepts and terms (see below) |
 | **Exam Outline** | The official CISSP exam outline for the domain, in two sub-tabs:<br>**Current outline:** every objective and topic from ISC2's outline effective 15 April 2024, with how AI security fits the domain. Search to filter.<br>**Updated outline:** the domain's title and weight from 15 April 2027 and ISC2's overview of what changes. It opens first if your exam date is on or after that day.<br>Both link to the official ISC2 pages and PDFs, which take precedence. |
+| **FlowLab** | The domain's processes as flows, lifecycles and decision paths, from [CISSP FlowLab](#cissp-flowlab): what happens FIRST and NEXT, who is responsible, decision points and controls. Open the must-know diagrams with exam notes, put the steps in order, or take a domain-only **What comes NEXT?** quiz. |
 | **Resources** | Recommended books (with chapter references), videos, credits, and mindmap downloads as full-screen viewer, PDF or JPG |
 
 **Recall mode:** in Key Concepts and Key Terms, this hides the definitions so you can test yourself, then reveal them one at a time.
@@ -225,6 +226,7 @@ Many CISSP questions ask what should happen **FIRST** or **NEXT**, who is respon
 - **Put in order:** the steps of a flow are shuffled and you tap them in sequence. You see which steps were in the wrong place, and the card shows **✓ ordered** once you get it right.
 - **What comes NEXT? quiz:** five quick questions drawn from the domain or search you're looking at.
 - **Find what you need:** a tab for each domain, a search box, and a **Priority 25 only** switch.
+- **In each domain too:** every CISSP domain's Study Hub has a **FlowLab** tab with just that domain's flows, its own search and a quiz on that domain.
 
 ---
 
