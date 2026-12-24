@@ -2,7 +2,7 @@
 
 <h1 align="center">CISSP Interactive Mindmap & Study Companion</h1>
 
-**An interactive study companion for the CISSP exam.** Explore every domain as a zoomable mindmap, track what you've covered, keep your own notes next to every topic, drill flashcards, take practice tests, follow a study plan that counts down to your exam date, and **level up in Game mode**, where you practise the decisions a security leader makes, from practitioner all the way to CISO, including the new **CISSP Story Campaign**: your first 90 days as CISO of a fictional company.
+**An interactive study companion for the CISSP exam.** Explore every domain as a zoomable mindmap, track what you've covered, keep your own notes next to every topic, drill flashcards, take practice tests, follow a study plan that counts down to your exam date, and **level up in Game mode**, where you practise the decisions a security leader makes, from practitioner all the way to CISO, including the new **CISSP Story Campaign**: your first 90 days as CISO of a fictional company. The new **CISSP FlowLab** turns 94 processes into flows, so you can answer the exam's "What should happen FIRST or NEXT?" questions.
 
 ### 👉 Live at **[mindmap.sajinshivdas.online](https://mindmap.sajinshivdas.online)**
 
@@ -34,6 +34,7 @@ The 21-slide visual walkthrough shows every feature in dark and light mode, incl
 - [Flashcards and quizzes](#flashcards-and-quizzes)
 - [Interactive mindmaps](#interactive-mindmaps)
 - [Checklist](#checklist)
+- [CISSP FlowLab](#cissp-flowlab) 🧭 **new**
 - [Study dashboard and exam plan](#study-dashboard-and-exam-plan)
 - [Bookmarks, notes and search](#bookmarks-notes-and-search)
 - [Backup, restore and device transfer](#backup-restore-and-device-transfer)
@@ -72,6 +73,7 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 | ✅ **Checklist** | Every topic as a tick-list you can filter and export to Markdown |
 | 🔎 **Search** | One search across all topics, your notes and the Study Hub, acronyms included |
 | 📱 **Any device** | Works on desktop, tablet and phone. Moves your data between devices with a one-time QR code |
+| 🧭 **CISSP FlowLab** | 94 processes as flows, lifecycles and decision paths, marking what happens FIRST and NEXT and who is responsible. Includes 25 must-know diagrams with exam notes, put-the-steps-in-order practice and a "What comes NEXT?" quiz |
 | 🎮 **Game mode** | *Think Like a Security Leader*: climb from practitioner to CISO, unlocking a new rank character at each step, through decision scenarios with technician traps, an adaptive sprint, sequencing puzzles, branching crisis simulations, a board-meeting boss, speed rounds, daily quests and badges |
 | 📖 **Story campaign** | *Aegis Global: The First 90 Days*: live through one organization's incidents as its new CISO, with episodes, consequences that carry over, hidden risks to uncover and a debrief for every episode |
 | 🔒 **Private** | No account. Your study data never leaves your browser unless you send it |
@@ -200,6 +202,29 @@ Click a topic or press <kbd>Enter</kbd> to open its panel:
 - **Tick a whole branch at once:** ticking a parent row marks everything under it, and **Undo** is offered straight away.
 - **Expand or collapse all**, or **export the checklist as a Markdown file** (`.md`).
 - **One shared status:** the checklist, the mindmaps, the dashboard and the plan all use the same status for each topic, so ticking something anywhere updates it everywhere.
+
+---
+
+## CISSP FlowLab
+
+Many CISSP questions ask what should happen **FIRST** or **NEXT**, who is responsible, or in what order a governance process runs. FlowLab puts the concepts that are easier to remember as a flow, lifecycle or decision path in one place. Open it from **CISSP FlowLab** in the menu, or at [`/flowlab`](https://mindmap.sajinshivdas.online/flowlab).
+
+<img src="docs/media/flowlab.webp" alt="FlowLab: flow cards marked FIRST, decision, control and outcome, filtering by domain, the Kerberos diagram with exam notes, putting the joiner-mover-leaver steps in order, and the What comes NEXT? quiz" width="100%">
+
+- **94 flows across all 8 domains:** risk management, BIA and BCP, the data lifecycle, PKI, the OSI model, the TCP handshake, DNS, TLS, Kerberos, SAML, OAuth, incident response, forensics, change management, the secure SDLC, DevSecOps and more.
+- **Every step tagged:** each card shows the steps in order and marks the **FIRST** step, the **NEXT** step, **decision points**, **security controls** and the **outcome**, with an exam tip.
+- **25 must-know diagrams:** the most-tested flows open a full diagram, in dark or light to match your theme. Next to the diagram, an exam panel spells out:
+  - what comes **FIRST**
+  - **WHO is responsible**
+  - the **decision point**
+  - the **security control**
+  - the **outcome**
+  - the **exam trap**
+  - the branches and exceptions
+- **The right diagram for each flow:** protocols such as Kerberos, TLS and OAuth are drawn as **sequence** diagrams (who sends what to whom). Things that change state, such as certificates, data and staff accounts, are drawn as **lifecycles**. Processes are drawn as **workflows**. A badge on every card names the type. The diagrams were made with [Archify](https://github.com/tt-a1i/archify), which also chose each diagram type.
+- **Put in order:** the steps of a flow are shuffled and you tap them in sequence. You see which steps were in the wrong place, and the card shows **✓ ordered** once you get it right.
+- **What comes NEXT? quiz:** five quick questions drawn from the domain or search you're looking at.
+- **Find what you need:** a tab for each domain, a search box, and a **Priority 25 only** switch.
 
 ---
 
@@ -1041,6 +1066,7 @@ Sources: [ISC2 CISSP Certification Exam Outline](https://www.isc2.org/certificat
 7. **Back up or send your data to your phone** so you can revise anywhere.
 8. **Do the Daily Briefing every day** in Game mode. Five minutes keeps your shield up, your streak alive and your weak spots coming back until you've fixed them.
 9. **Read why the wrong answers tempt you.** In the Decision Arena, the explanation for each wrong option teaches the CISSP mindset faster than the right answer alone.
+10. **Practise the order of processes in FlowLab.** If a question asks what to do FIRST or NEXT, you can answer it once you can put the flow in order without looking.
 
 ---
 
