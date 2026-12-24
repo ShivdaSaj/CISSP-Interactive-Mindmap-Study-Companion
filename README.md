@@ -45,6 +45,7 @@ The 21-slide visual walkthrough shows every feature in dark and light mode, incl
 - [On your phone](#on-your-phone)
 - [Keyboard shortcuts](#keyboard-shortcuts)
 - [CISSP exam outline changes in 2027](#cissp-exam-outline-changes-in-2027)
+- [How it works](#how-it-works)
 - [Privacy](#privacy)
 - [Tips for using it well](#tips-for-using-it-well)
 - [Code of ethics and copyright](#code-of-ethics-and-copyright)
@@ -993,6 +994,17 @@ The site follows the CISSP exam outline effective **15 April 2024**. ISC2 announ
 | 8. Software Development Security | 10% | 11.2% | +1.2 |
 
 Sources: [ISC2 CISSP Certification Exam Outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) and [ISC2: 2027 CISSP Exam Outline Update](https://www.isc2.org/Insights/2026/11/cissp-exam-outline-update) (24 November 2026). The official ISC2 pages take precedence over this summary.
+
+---
+
+## How it works
+
+<img src="docs/media/portal-workflow.svg" alt="Workflow: the learner opens the site, the browser app loads the shared content and routes to the study pages, progress is saved in the browser's IndexedDB, and backups go to a file or an encrypted transfer link. If the server can't be reached, the last saved copy of the content is used." width="100%">
+
+- **You open the site.** The app loads the shared content (mindmaps, Study Hub, Game mode) and takes you to the page you asked for.
+- **You study.** Everything you do, from marking topics studied to notes, your plan and Game mode XP, is saved in **your own browser** (IndexedDB), never on the server.
+- **You keep it safe.** Download a backup file, or send your data to another device with an end-to-end encrypted link that expires after 15 minutes or on first use.
+- **If the server can't be reached,** the last saved copy of the content is shown, so you can keep studying.
 
 ---
 
