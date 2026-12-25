@@ -957,8 +957,9 @@ Your choices are saved in your browser.
 
 ## Dark and light themes
 
-<img src="docs/media/themes.webp" alt="Switching between dark and light themes on the home page and a mindmap" width="100%">
+<img src="docs/media/themes.webp" alt="The home page and a mindmap in the dark and light themes" width="100%">
 
+- **Obsidian Indigo:** a near-black dark theme and a neutral light theme, with one indigo accent for buttons, links and the active tab. Buttons are solid indigo, and text meets the WCAG AA contrast minimum (4.5:1) in both themes.
 - **Switching:** press <kbd>T</kbd> or the 🌙 / ☀️ button.
 - **Your choice is kept:** the site remembers your theme, and on a first visit it follows your device setting.
 - **Built for both:** every screen, chart and the mindmap heat-map are designed for both themes.
