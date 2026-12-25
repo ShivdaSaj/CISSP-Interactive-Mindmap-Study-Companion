@@ -86,6 +86,10 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 
 <img src="docs/media/home.webp" alt="The home page: the main button, search box, What's inside panel, the Game mode and FlowLab cards and the When is your exam? question" width="100%">
 
+- **Animated logo:** at the top of the page the logo builds itself like a growing mindmap: the centre topic, three branches, then the check badge. Every few seconds a light sweeps across it and a small signal runs along a branch. Hover over it to replay. It stays still if your device asks for reduced motion.
+
+  <img src="docs/media/logo-animation.gif" alt="The CISSP Mindmap logo building itself: the tile, the centre topic, three branches, end topics, then the check badge and tick" width="160">
+
 - **One main button:** on your first visit it reads **Start with Domain 1**. After that it's **Continue**, which names the last topic you opened and takes you straight back to it. A line underneath shows where that topic sits (for example *Domain 5 › … › LDAP › X.500 standard*).
 - **Search box:** type in the hero to search every topic, the study hub and your notes, or pick an example (Kerberos, BIA, Bell-LaPadula, Due care). Press <kbd>/</kbd> to search from anywhere.
 - **Side panel:** new visitors see **What's inside** (mindmaps, CISSP FlowLab and Game mode). Once you've started, it shows your overall progress ring, completed and in-progress topics, notes, your **day streak** and the **exam chip** (days left and branches a day, or **Set your exam date**).
