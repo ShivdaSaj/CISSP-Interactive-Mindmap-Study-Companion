@@ -82,6 +82,8 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 
 ## Home
 
+**The menu:** Home, Game and CISSP FlowLab sit in the header, and your own pages (Dashboard, Checklist, Bookmarks, Notes and Backup) are grouped under **My study**. On a phone they're all in the ☰ menu.
+
 <img src="docs/media/home.webp" alt="The home page: the main button, search box, What's inside panel, the Game mode and FlowLab cards and the When is your exam? question" width="100%">
 
 - **One main button:** on your first visit it reads **Start with Domain 1**. After that it's **Continue**, which names the last topic you opened and takes you straight back to it. A line underneath shows where that topic sits (for example *Domain 5 › … › LDAP › X.500 standard*).
@@ -97,10 +99,10 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 
 - **Domain cards:** one card per domain, with its colour, icon, **share of the exam** and a progress bar showing completed and in-progress topics.
 - **Sort the domains** by **domain order**, **exam weight** or **least covered**, to start where the marks are or where you're weakest. Your choice is remembered.
-- **Weight map:** switch from **Cards** to **Weight map** to see each domain as a tile sized by its share of the exam and filled with your progress. Switch between the **2024 outline** and the weights **from 15 April 2027**, and the tiles rearrange.
+- **Weight map:** switch from **Cards** to **Weight map** to see each domain as a tile sized by its share of the exam and filled with your progress. Switch between the **2024 outline** and the weights **from 15 April 2027**, and the tiles rearrange. Before you've studied anything, each tile shows how many topics the domain has.
 - **Study aids:** Memory and Mnemonic, and Threats & Countermeasures, sit in their own row below the domains.
 
-<img src="docs/media/home-map.webp" alt="The weight map: domains sized by their share of the exam from 15 April 2027" width="100%">
+<img src="docs/media/home-map.webp" alt="The weight map for a new visitor: domains sized by their share of the exam, with each domain's topic count" width="100%">
 
 ---
 
@@ -976,7 +978,7 @@ Your choices are saved in your browser.
   <img src="docs/media/phone.webp" alt="The home page, a mindmap and the dashboard on a phone" width="360">
 </p>
 
-- **Layout:** works on phones and tablets, with a ☰ menu, touch-friendly controls, and **pinch to zoom** on the mindmaps.
+- **Layout:** works on phones and tablets, with a ☰ menu (your own pages are grouped under *My study*), touch-friendly controls, and **pinch to zoom** on the mindmaps.
 - **Add to home screen:** it opens like an app, with its own icon.
 - **Moving between devices:** use [Send to another device](#send-to-another-device) to move your progress from your laptop to your phone and back.
 
