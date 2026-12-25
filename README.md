@@ -969,6 +969,7 @@ Your choices are saved in your browser.
 - **Your choice is kept:** the site remembers your theme, and on a first visit it follows your device setting.
 - **Built for both:** every screen, chart and the mindmap heat-map are designed for both themes.
 - **Reduced motion:** animations are toned down if your device asks for reduced motion.
+- **Keyboard friendly:** every button, link, tab and search field shows a clear focus ring when you move through the page with <kbd>Tab</kbd>, in both themes.
 
 ---
 
@@ -979,6 +980,7 @@ Your choices are saved in your browser.
 </p>
 
 - **Layout:** works on phones and tablets, with a ☰ menu (your own pages are grouped under *My study*), touch-friendly controls, and **pinch to zoom** on the mindmaps.
+- **Light on your battery:** on phones, cards use solid colours instead of the blurred glass effect, and the background glow stays still.
 - **Add to home screen:** it opens like an app, with its own icon.
 - **Moving between devices:** use [Send to another device](#send-to-another-device) to move your progress from your laptop to your phone and back.
 
