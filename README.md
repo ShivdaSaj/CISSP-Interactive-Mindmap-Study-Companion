@@ -82,9 +82,10 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 
 ## Home
 
-<img src="docs/media/home.webp" alt="The home page: the main button, What's inside panel, the Game mode and FlowLab cards and the When is your exam? question" width="100%">
+<img src="docs/media/home.webp" alt="The home page: the main button, search box, What's inside panel, the Game mode and FlowLab cards and the When is your exam? question" width="100%">
 
-- **One main button:** on your first visit it reads **Start with Domain 1**. After that it's **Continue**, which takes you back to the last topic you opened.
+- **One main button:** on your first visit it reads **Start with Domain 1**. After that it's **Continue**, which names the last topic you opened and takes you straight back to it. A line underneath shows where that topic sits (for example *Domain 5 › … › LDAP › X.500 standard*).
+- **Search box:** type in the hero to search every topic, the study hub and your notes, or pick an example (Kerberos, BIA, Bell-LaPadula, Due care). Press <kbd>/</kbd> to search from anywhere.
 - **Side panel:** new visitors see **What's inside** (mindmaps, CISSP FlowLab and Game mode). Once you've started, it shows your overall progress ring, completed and in-progress topics, notes, your **day streak** and the **exam chip** (days left and branches a day, or **Set your exam date**).
 - **Date and time:** a clock at the top of the side panel, in your own time zone (see [Date, time and time zone](#date-time-and-time-zone)).
 - **What's new:** cards for Game mode and CISSP FlowLab, and a one-line note about the exam outline with a **Compare the new weights** button.
