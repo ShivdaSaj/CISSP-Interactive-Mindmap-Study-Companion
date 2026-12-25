@@ -89,6 +89,8 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 - **Side panel:** new visitors see **What's inside** (mindmaps, CISSP FlowLab and Game mode). Once you've started, it shows your overall progress ring, completed and in-progress topics, notes, your **day streak** and the **exam chip** (days left and branches a day, or **Set your exam date**).
 - **Date and time:** a clock at the top of the side panel, in your own time zone (see [Date, time and time zone](#date-time-and-time-zone)).
 - **What's new:** cards for Game mode and CISSP FlowLab, and a one-line note about the exam outline with a **Compare the new weights** button.
+- **Today's target:** once you've set an exam date, a strip shows how many main branches you've finished today against your daily goal, and the next branch to study with a **Start** button. On rest days it names your next study day, and near the exam it switches to revision.
+- **Entrance animation:** the page slides gently into place, and sections below rise in as you scroll. It's switched off if your device asks for reduced motion.
 - **When is your exam?:** until you set an exam date, pick *within a month*, *1 to 3 months*, *3+ months* or *not booked yet* to get a three-step starter plan with links. Your answer is remembered.
 
 <img src="docs/media/home-plan.webp" alt="The When is your exam? question with a starter plan, and the domain cards with their exam weights" width="100%">
