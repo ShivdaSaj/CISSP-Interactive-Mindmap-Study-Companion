@@ -82,13 +82,22 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 
 ## Home
 
-<img src="docs/media/home.webp" alt="The home page: progress, streak and exam countdown, the clock and a card for each domain" width="100%">
+<img src="docs/media/home.webp" alt="The home page: the main button, What's inside panel, the Game mode and FlowLab cards and the When is your exam? question" width="100%">
 
-- **Your progress at a glance:** an overall progress ring, plus counts of completed topics, topics in progress, notes and your **day streak**.
-- **Continue where you left off:** the main button takes you back to the last topic you opened. On your first visit it reads **Start exploring**.
-- **Exam chip:** shows the days left to your exam and how many branches to study each day. Before you set a date, it reads **Set your exam date**.
-- **Domain cards:** one card per domain, with its colour, icon, topic count and a progress bar showing completed and in-progress topics.
-- **Date and time:** a clock above the progress ring, in your own time zone (see [Date, time and time zone](#date-time-and-time-zone)).
+- **One main button:** on your first visit it reads **Start with Domain 1**. After that it's **Continue**, which takes you back to the last topic you opened.
+- **Side panel:** new visitors see **What's inside** (mindmaps, CISSP FlowLab and Game mode). Once you've started, it shows your overall progress ring, completed and in-progress topics, notes, your **day streak** and the **exam chip** (days left and branches a day, or **Set your exam date**).
+- **Date and time:** a clock at the top of the side panel, in your own time zone (see [Date, time and time zone](#date-time-and-time-zone)).
+- **What's new:** cards for Game mode and CISSP FlowLab, and a one-line note about the exam outline with a **Compare the new weights** button.
+- **When is your exam?:** until you set an exam date, pick *within a month*, *1 to 3 months*, *3+ months* or *not booked yet* to get a three-step starter plan with links. Your answer is remembered.
+
+<img src="docs/media/home-plan.webp" alt="The When is your exam? question with a starter plan, and the domain cards with their exam weights" width="100%">
+
+- **Domain cards:** one card per domain, with its colour, icon, **share of the exam** and a progress bar showing completed and in-progress topics.
+- **Sort the domains** by **domain order**, **exam weight** or **least covered**, to start where the marks are or where you're weakest. Your choice is remembered.
+- **Weight map:** switch from **Cards** to **Weight map** to see each domain as a tile sized by its share of the exam and filled with your progress. Switch between the **2024 outline** and the weights **from 15 April 2027**, and the tiles rearrange.
+- **Study aids:** Memory and Mnemonic, and Threats & Countermeasures, sit in their own row below the domains.
+
+<img src="docs/media/home-map.webp" alt="The weight map: domains sized by their share of the exam from 15 April 2027" width="100%">
 
 ---
 
@@ -936,7 +945,7 @@ The story campaign on a phone: the overview, a decision scene, a result with a h
 
 <img src="docs/media/clock.webp" alt="The clock panel: searching for a time zone and choosing the format" width="100%">
 
-The home page shows the date, time and your time zone above the progress ring. Click it to open a panel with:
+The home page shows the date, time and your time zone at the top of the side panel. Click it to open a panel with:
 - the live time, the full date, and the time zone with its UTC offset
 - **time zone search** by city, region or offset, for example `new york`, `kolkata` or `+5:30`
 - **12-hour / 24-hour / automatic** format and a **Show seconds** switch
@@ -1006,7 +1015,7 @@ Press <kbd>?</kbd> anywhere to see them.
 
 The site follows the CISSP exam outline effective **15 April 2024**. ISC2 announced an updated outline that takes effect on **15 April 2027**. Exams taken before that date use the current outline; exams on or after it use the new one.
 
-- **A disclaimer** on the home page and the Dashboard links to both outlines, with a **Compare weights** button.
+- **A disclaimer** on the Dashboard links to both outlines, with a **Compare weights** button. The home page has a one-line note with a **Compare the new weights** button, and its **weight map** shows the domains sized by either outline.
 - **A pop-up** appears when you set an exam date on or after 15 April 2027. It repeats the disclaimer, compares the weights this site uses with the 2027 weights, and summarises what changes in each domain. It's shown once for each exam date, and the **2027 exam outline applies** tag under your exam date opens it again.
 
 | Domain | This site (2024 outline) | From 15 April 2027 | Change |
