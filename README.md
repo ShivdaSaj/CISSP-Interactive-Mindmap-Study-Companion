@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo.svg" alt="CISSP Mindmap logo" width="120" height="120"></p>
+<p align="center"><img src="docs/logo-animated.svg" alt="CISSP Mindmap logo: a mindmap with a check badge" width="132" height="132"></p>
 
 <h1 align="center">CISSP Interactive Mindmap & Study Companion</h1>
 
