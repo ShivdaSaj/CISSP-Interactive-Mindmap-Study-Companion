@@ -88,7 +88,7 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 
 - **Animated logo:** at the top of the page the logo builds itself like a growing mindmap: the centre topic, three branches, then the check badge. Every few seconds a light sweeps across it and a small signal runs along a branch. Hover over it to replay. It stays still if your device asks for reduced motion.
 
-  <img src="docs/media/logo-animation.gif" alt="The CISSP Mindmap logo building itself: the tile, the centre topic, three branches, end topics, then the check badge and tick" width="160">
+  <img src="docs/logo-animated.svg" alt="The CISSP Mindmap logo building itself: the tile, the centre topic, three branches, end topics, then the check badge and tick" width="160" height="160">
 
 - **A lively first look:** the headline rises in word by word, and the topic and domain counts count up. Further down, a small map of the syllabus grows as you scroll: branches reach out from a CISSP hub to all eight domains, each dot sized by its share of the exam. All of it stays still if your device asks for reduced motion.
 - **Water behind the headline:** on a desktop with a mouse, soft indigo ripples move behind the hero. Your mouse leaves a faint wake, a gentle drop falls now and then, and clicking empty space drops a water drop with a small splash and a soft *plop*. The speaker button in the corner mutes the sound, and the site remembers your choice. Phones, small windows and reduced-motion settings get the plain version. (The site can also show a drifting network of linked dots instead.)
