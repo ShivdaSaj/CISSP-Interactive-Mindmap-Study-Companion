@@ -990,7 +990,7 @@ Your choices are saved in your browser.
   <img src="docs/media/phone.webp" alt="The home page, a mindmap and the dashboard on a phone" width="360">
 </p>
 
-- **Layout:** works on phones and tablets, with a ☰ menu (your own pages are grouped under *My study*), touch-friendly controls, and **pinch to zoom** on the mindmaps.
+- **Layout:** works on phones and tablets, with a ☰ menu (your own pages are grouped under *My study*), touch-friendly controls, and **pinch to zoom** on the mindmaps. On a map, the controls dim while you study but still respond to the first tap.
 - **Light on your battery:** on phones, cards use solid colours instead of the blurred glass effect, and the background glow stays still.
 - **Add to home screen:** it opens like an app, with its own icon.
 - **Moving between devices:** use [Send to another device](#send-to-another-device) to move your progress from your laptop to your phone and back.
