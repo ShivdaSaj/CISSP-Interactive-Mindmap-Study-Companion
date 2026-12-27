@@ -840,6 +840,7 @@ Win the board's confidence with the real CISSP mindset: technical knowledge, plu
 - **How it plays:** **10 cards**, each a concept or term with a short description. Sort each one into the right one of the **8 domains**.
 - **Why it helps:** it trains the "mile wide" breadth the exam demands.
 - **After each card:** you see the right domain and a link to read the term in the Study Hub.
+- **The deck:** every Study Hub term and concept with a name of up to 50 characters, so it now includes the 45 new terms listed under [Term Blitz](#term-blitz), from fire classes and cipher modes to SOC reports and the standards of proof.
 
 ### Profile: your CISSP mindset
 
