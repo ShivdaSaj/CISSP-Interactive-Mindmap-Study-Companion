@@ -684,7 +684,18 @@ The **Risk register** tab lists the risks you've uncovered through incidents, au
 
 ### Decision Arena
 
-The heart of the game: **53 scenarios** across all eight domains, where every answer looks reasonable and you have to find the one a security leader would choose.
+The heart of the game: **67 scenarios** across all eight domains, where every answer looks reasonable and you have to find the one a security leader would choose.
+
+**New:** 14 scenarios on the topics that came to FlowLab from the *Mnemonic and Memorization Technique* mindmap. They use its mnemonics in their explanations, for example *A = Ashes, B = Boil, C = ElectriCity* when a server room's power unit catches fire.
+
+| Domain | New scenarios |
+|---|---|
+| D1 | Who accepts residual risk in the NIST RMF · Which control is administrative · Choosing PASTA for a business-led threat model |
+| D2 | An unmapped acquisition: what to do first · Security needs before the purchase |
+| D3 | Fire extinguisher classes · The weakest cipher mode (ECB) · What EAL4 really means · Protection rings and system calls |
+| D5 | The most dangerous biometric error · Comparing readers by crossover error rate |
+| D6 | Preparing for a SOC 2 audit |
+| D7 | Legal hold before collection · The standard of proof in a civil case |
 
 <img src="docs/media/arena.webp" alt="Decision Arena: falling for a technician trap, then getting one right, with every option explained" width="100%">
 
@@ -743,6 +754,15 @@ The CISSP tests whether you know the **order** things happen in. Tap the steps i
 | Kerberos authentication | D5 | 6 | ◆◆ |
 | Penetration test phases (NIST SP 800-115) | D6 | 4 | ◆◆ |
 | NIST Risk Management Framework | D1 | 7 | ◆◆◆ |
+| Asset lifecycle 🆕 | D2 | 5 | ◆ |
+| Protection rings 🆕 | D3 | 4 | ◆ |
+| IT asset management lifecycle 🆕 | D2 | 6 | ◆◆ |
+| e-Discovery (EDRM) 🆕 | D7 | 9 | ◆◆ |
+| PASTA threat modeling 🆕 | D1 | 7 | ◆◆◆ |
+| Common Criteria assurance levels 🆕 | D3 | 7 | ◆◆◆ |
+| Preparing and conducting a SOC audit 🆕 | D6 | 10 | ◆◆◆ |
+
+🆕 New puzzles, from the Mnemonic mindmap topics added to FlowLab. Their prompts include the mnemonic, such as *In Summer, Monkeys Roam Daily* or *Zero KODU*.
 
 **Scoring:** a perfect order earns the most XP and counts toward the *Process Master* badge. A tile shows your best result (*Perfect* or *Best: 1 mistake*), and you can retry as often as you like.
 
