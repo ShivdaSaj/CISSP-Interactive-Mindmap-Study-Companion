@@ -2,7 +2,7 @@
 
 <h1 align="center">CISSP Interactive Mindmap & Study Companion</h1>
 
-**An interactive study companion for the CISSP exam.** Explore every domain as a zoomable mindmap, track what you've covered, keep your own notes next to every topic, drill flashcards, take practice tests, follow a study plan that counts down to your exam date, and **level up in Game mode**, where you practise the decisions a security leader makes, from practitioner all the way to CISO, including the new **CISSP Story Campaign**: your first 90 days as CISO of a fictional company. The new **CISSP FlowLab** turns 94 processes into flows, so you can answer the exam's "What should happen FIRST or NEXT?" questions.
+**An interactive study companion for the CISSP exam.** Explore every domain as a zoomable mindmap, track what you've covered, keep your own notes next to every topic, drill flashcards, take practice tests, follow a study plan that counts down to your exam date, and **level up in Game mode**, where you practise the decisions a security leader makes, from practitioner all the way to CISO, including the new **CISSP Story Campaign**: your first 90 days as CISO of a fictional company. The new **CISSP FlowLab** turns 107 processes into flows, so you can answer the exam's "What should happen FIRST or NEXT?" questions.
 
 ### 👉 Live at **[mindmap.sajinshivdas.online](https://mindmap.sajinshivdas.online)**
 
@@ -73,7 +73,7 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 | ✅ **Checklist** | Every topic as a tick-list you can filter and export to Markdown |
 | 🔎 **Search** | One search across all topics, your notes and the Study Hub, acronyms included |
 | 📱 **Any device** | Works on desktop, tablet and phone. Moves your data between devices with a one-time QR code |
-| 🧭 **CISSP FlowLab** | 94 processes as flows, lifecycles and decision paths, marking what happens FIRST and NEXT and who is responsible. Includes 25 must-know diagrams with exam notes, a memory aid for every flow, put-the-steps-in-order practice and a "What comes NEXT?" quiz |
+| 🧭 **CISSP FlowLab** | 107 processes as flows, lifecycles and decision paths, marking what happens FIRST and NEXT and who is responsible. Includes 25 must-know diagrams with exam notes, a memory aid for every flow, put-the-steps-in-order practice and a "What comes NEXT?" quiz |
 | 🎮 **Game mode** | *Think Like a Security Leader*: climb from practitioner to CISO, unlocking a new rank character at each step, through decision scenarios with technician traps, an adaptive sprint, sequencing puzzles, branching crisis simulations, a board-meeting boss, speed rounds, daily quests and badges |
 | 📖 **Story campaign** | *Aegis Global: The First 90 Days*: live through one organization's incidents as its new CISO, with episodes, consequences that carry over, hidden risks to uncover and a debrief for every episode |
 | 🔒 **Private** | No account. Your study data never leaves your browser unless you send it |
@@ -237,7 +237,7 @@ Many CISSP questions ask what should happen **FIRST** or **NEXT**, who is respon
 
 <img src="docs/media/flowlab.webp" alt="FlowLab: flow cards marked FIRST, decision, control and outcome, filtering by domain, the Kerberos diagram with exam notes, putting the joiner-mover-leaver steps in order, and the What comes NEXT? quiz" width="100%">
 
-- **94 flows across all 8 domains:** risk management, BIA and BCP, the data lifecycle, PKI, the OSI model, the TCP handshake, DNS, TLS, Kerberos, SAML, OAuth, incident response, forensics, change management, the secure SDLC, DevSecOps and more.
+- **107 flows across all 8 domains:** risk management, BIA and BCP, the data lifecycle, PKI, the OSI model, the TCP handshake, DNS, TLS, Kerberos, SAML, OAuth, incident response, forensics, change management, the secure SDLC, DevSecOps and more.
 - **Every step tagged:** each card shows the steps in order and marks the **FIRST** step, the **NEXT** step, **decision points**, **security controls** and the **outcome**, with an exam tip.
 - **25 must-know diagrams:** the most-tested flows open a full diagram, in dark or light to match your theme. Next to the diagram, an exam panel spells out:
   - what comes **FIRST**
@@ -248,7 +248,7 @@ Many CISSP questions ask what should happen **FIRST** or **NEXT**, who is respon
   - the **exam trap**
   - the branches and exceptions
 - **The right diagram for each flow:** protocols such as Kerberos, TLS and OAuth are drawn as **sequence** diagrams (who sends what to whom). Things that change state, such as certificates, data and staff accounts, are drawn as **lifecycles**. Processes are drawn as **workflows**. A badge on every card names the type. The diagrams were made with [Archify](https://github.com/tt-a1i/archify), which also chose each diagram type.
-- **Memory aid for every flow:** each card has a **Memory aid** row that shows a mnemonic or memory tip, for example *All People Seem To Need Data Processing* for the OSI layers or *Curious Squirrels Usually Sneak Around Daisies* for the data lifecycle. Tap it to see what each word stands for, extra tips and a link to the topic in the **Mnemonic and Memorization Technique** mindmap. On the 25 must-know flows the same aid sits under the diagram. 41 come from that mindmap; the other 53 were written for FlowLab and have since been added to the mindmap too, under each domain.
+- **Memory aid for every flow:** each card has a **Memory aid** row that shows a mnemonic or memory tip, for example *All People Seem To Need Data Processing* for the OSI layers or *Curious Squirrels Usually Sneak Around Daisies* for the data lifecycle. Tap it to see what each word stands for, extra tips and a link to the topic in the **Mnemonic and Memorization Technique** mindmap. On the 25 must-know flows the same aid sits under the diagram. 41 come from that mindmap; the other 53 were written for FlowLab and have since been added to the mindmap too, under each domain. 13 topics, such as the NIST RMF steps, fire extinguisher classes and the ring model, came to FlowLab from the mindmap, with its mnemonics.
 - **Put in order:** the steps of a flow are shuffled and you tap them in sequence. You see which steps were in the wrong place, and the card shows **✓ ordered** once you get it right.
 - **What comes NEXT? quiz:** five quick questions drawn from the domain or search you're looking at.
 - **Find what you need:** a tab for each domain, a search box, and a **Priority 25 only** switch.
