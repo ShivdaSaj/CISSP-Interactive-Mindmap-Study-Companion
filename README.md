@@ -822,6 +822,16 @@ Win the board's confidence with the real CISSP mindset: technical knowledge, plu
 - **How it plays:** **60 seconds** on the clock. Read a definition, pick the matching term from four. Every term comes from the Study Hub, and you can choose one domain or all of them.
 - **Scoring:** a streak of 3+ right answers 🔥 scores double, and the timer turns red in the last 10 seconds.
 - **At the end:** your score (and a new personal best, if you beat it), plus links to the Study Hub for every term you missed.
+- **New terms:** 45 terms from the topics added to FlowLab from the *Mnemonic and Memorization Technique* mindmap, now in the Study Hub and the Blitz. Some definitions carry their mnemonic, so you practise both:
+
+| Domain | New terms |
+|---|---|
+| D1 | NIST RMF · Authorizing Official · Administrative, Physical and Technical controls · PASTA · STRIDE · DREAD |
+| D2 | Asset lifecycle · IT asset management · Defensible destruction |
+| D3 | Fire classes A, B, C, D and K · EAL · Protection Profile · Security Target · Target of Evaluation · ECB, CBC, CFB, OFB and CTR modes · Protection ring model · System call |
+| D5 | False rejection rate · False acceptance rate · Crossover error rate |
+| D6 | SOC 1, SOC 2 and SOC 3 · SOC Type 1 and Type 2 reports · Gap analysis |
+| D7 | e-Discovery · EDRM · Spoliation · Beyond a reasonable doubt · Preponderance of the evidence · Operational, criminal, civil and regulatory investigations |
 
 ### Domain Sorter
 
