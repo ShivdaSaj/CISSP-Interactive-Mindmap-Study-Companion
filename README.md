@@ -2,7 +2,7 @@
 
 <h1 align="center">CISSP Interactive Mindmap & Study Companion</h1>
 
-**An interactive study companion for the CISSP exam.** Explore every domain as a zoomable mindmap, track what you've covered, keep your own notes next to every topic, drill flashcards, take practice tests, follow a study plan that counts down to your exam date, and **level up in Game mode**, where you practise the decisions a security leader makes, from practitioner all the way to CISO, including the new **CISSP Story Campaign**: your first 90 days as CISO of a fictional company. The new **CISSP FlowLab** turns 107 processes into flows, so you can answer the exam's "What should happen FIRST or NEXT?" questions.
+**An interactive study companion for the CISSP exam.** Explore every domain as a zoomable mindmap, track what you've covered, keep your own notes next to every topic, drill flashcards, take practice tests, follow a study plan that counts down to your exam date, and **level up in Game mode**, where you practise the decisions a security leader makes, from practitioner all the way to CISO, including the new **CISSP Story Campaign**: your first 90 days as CISO of a fictional company. The new **CISSP FlowLab** turns 107 processes into flows, so you can answer the exam's "What should happen FIRST or NEXT?" questions, and the new **Exam Strategy** tab covers the 10 key topics and habits for exam readiness, with animated graphics and a quick check for each.
 
 ### 👉 Live at **[mindmap.sajinshivdas.online](https://mindmap.sajinshivdas.online)**
 
@@ -35,6 +35,7 @@ The 21-slide visual walkthrough shows every feature in dark and light mode, incl
 - [Interactive mindmaps](#interactive-mindmaps)
 - [Checklist](#checklist)
 - [CISSP FlowLab](#cissp-flowlab) 🧭 **new**
+- [Exam Strategy](#exam-strategy) 🎯 **new**
 - [Study dashboard and exam plan](#study-dashboard-and-exam-plan)
 - [Bookmarks, notes and search](#bookmarks-notes-and-search)
 - [Backup, restore and device transfer](#backup-restore-and-device-transfer)
@@ -74,6 +75,7 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 | 🔎 **Search** | One search across all topics, your notes and the Study Hub, acronyms included |
 | 📱 **Any device** | Works on desktop, tablet and phone. Moves your data between devices with a one-time QR code |
 | 🧭 **CISSP FlowLab** | 107 processes as flows, lifecycles and decision paths, marking what happens FIRST and NEXT and who is responsible. Includes 25 must-know diagrams with exam notes, a memory aid for every flow, put-the-steps-in-order practice and a "What comes NEXT?" quiz |
+| 🎯 **Exam Strategy** | 10 key topics and strategies for exam readiness, from your study plan and the CISSP mindset to quantitative risk and pacing on exam day. Each has an animated graphic, the key points, how it's tested, the exam trap and a quick check, plus an *Am I ready?* checklist |
 | 🎮 **Game mode** | *Think Like a Security Leader*: climb from practitioner to CISO, unlocking a new rank character at each step, through decision scenarios with technician traps, an adaptive sprint, sequencing puzzles, branching crisis simulations, a board-meeting boss, speed rounds, daily quests and badges |
 | 📖 **Story campaign** | *Aegis Global: The First 90 Days*: live through one organization's incidents as its new CISO, with episodes, consequences that carry over, hidden risks to uncover and a debrief for every episode |
 | 🔒 **Private** | No account. Your study data never leaves your browser unless you send it |
@@ -82,7 +84,7 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 
 ## Home
 
-**The menu:** Home, Game and CISSP FlowLab sit in the header, and your own pages (Dashboard, Checklist, Bookmarks, Notes and Backup) are grouped under **My study**. On a phone they're all in the ☰ menu.
+**The menu:** Home, Game, CISSP FlowLab and Exam Strategy sit in the header, and your own pages (Dashboard, Checklist, Bookmarks, Notes and Backup) are grouped under **My study**. On a phone they're all in the ☰ menu.
 
 <img src="docs/media/home.webp" alt="The home page: the main button, search box, What's inside panel, the Game mode and FlowLab cards and the When is your exam? question" width="100%">
 
@@ -99,9 +101,9 @@ The companion puts the whole syllabus in one place as mindmaps you can explore. 
 - **Smooth page changes:** click a domain card and it grows into the domain page; a mindmap card grows into the map. Going back shrinks it into place again (in browsers that support it, such as Chrome, Edge and Safari).
 - **One main button:** on your first visit it reads **Start with Domain 1**. After that it's **Continue**, which names the last topic you opened and takes you straight back to it. A line underneath shows where that topic sits (for example *Domain 5 › … › LDAP › X.500 standard*).
 - **Search box:** type in the hero to search every topic, the study hub and your notes, or pick an example (Kerberos, BIA, Bell-LaPadula, Due care). Press <kbd>/</kbd> to search from anywhere.
-- **Side panel:** new visitors see **What's inside** (mindmaps, CISSP FlowLab and Game mode). Once you've started, it shows your overall progress ring, completed and in-progress topics, notes, your **day streak** and the **exam chip** (days left and branches a day, or **Set your exam date**).
+- **Side panel:** new visitors see **What's inside** (mindmaps, CISSP FlowLab, Game mode and Exam Strategy). Once you've started, it shows your overall progress ring, completed and in-progress topics, notes, your **day streak** and the **exam chip** (days left and branches a day, or **Set your exam date**).
 - **Date and time:** a clock at the top of the side panel, in your own time zone (see [Date, time and time zone](#date-time-and-time-zone)).
-- **What's new:** cards for Game mode and CISSP FlowLab, and a one-line note about the exam outline with a **Compare the new weights** button.
+- **What's new:** cards for Game mode, CISSP FlowLab and Exam Strategy, and a one-line note about the exam outline with a **Compare the new weights** button.
 - **Today's target:** once you've set an exam date, a strip shows how many main branches you've finished today against your daily goal, and the next branch to study with a **Start** button. On rest days it names your next study day, and near the exam it switches to revision.
 - **Entrance animation:** the page slides gently into place, and sections below rise in as you scroll. It's switched off if your device asks for reduced motion.
 - **When is your exam?:** until you set an exam date, pick *within a month*, *1 to 3 months*, *3+ months* or *not booked yet* to get a three-step starter plan with links. Your answer is remembered.
@@ -253,6 +255,38 @@ Many CISSP questions ask what should happen **FIRST** or **NEXT**, who is respon
 - **What comes NEXT? quiz:** five quick questions drawn from the domain or search you're looking at.
 - **Find what you need:** a tab for each domain, a search box, and a **Priority 25 only** switch.
 - **In each domain too:** every CISSP domain's Study Hub has a **FlowLab** tab with just that domain's flows, its own search and a quiz on that domain.
+
+---
+
+## Exam Strategy
+
+Knowing the content is half of passing. The other half is preparing well, thinking the way the exam expects, and answering calmly under time pressure. **Exam Strategy** brings together the 10 topics and habits that matter most for exam readiness. Open it from **Exam Strategy** in the menu, or at [`/strategy`](https://mindmap.sajinshivdas.online/strategy).
+
+<img src="docs/media/exam-strategy.webp" alt="Exam Strategy: the exam at a glance with the adaptive-testing chart, then the 5 pillars, security models, the risk calculator, cloud shared responsibility and pacing" width="100%">
+
+- **The exam at a glance:** the format from ISC2's official pages (3 hours, 100 to 150 questions, a passing score of 700 out of 1000, 25 unscored questions, and no going back), with an animated chart of how the adaptive exam picks each question.
+- **10 key topics,** each with an animated graphic:
+
+  | # | Topic | The graphic |
+  |---|---|---|
+  | 1 | Exam prep strategy | The domain weights, and a study loop to follow |
+  | 2 | The CISSP mindset | A pyramid of priorities, with people and safety at the top |
+  | 3 | Data lifecycle | The six phases going round, from Create to Destroy |
+  | 4 | The 5 pillars | Confidentiality, integrity, availability, authenticity and non-repudiation |
+  | 5 | Incident management | The seven steps lighting up in turn |
+  | 6 | Cryptography concepts | Which key locks, unlocks, signs and verifies |
+  | 7 | Security models | Switch between Bell–LaPadula and Biba to see which reads and writes are allowed |
+  | 8 | Quantitative risk analysis | A live calculator: move the sliders to see SLE, ALE and whether a safeguard pays for itself |
+  | 9 | Cloud computing | Who runs each layer in on-premises, IaaS, PaaS and SaaS |
+  | 10 | Answering questions, managing time | A pacing clock: about 72 seconds a question |
+
+- **For every topic:** five key points, **how it is tested**, the common **exam trap**, a one-question **quick check** with an explanation, and links to the matching mindmaps, FlowLab flows and Game mode.
+- **Am I ready?:** a 10-point readiness checklist with a progress bar.
+- **Jump around:** a bar of topic buttons stays at the top as you scroll, and topics you've answered correctly are ticked.
+- **Stays on your device:** your quick-check answers and checklist ticks are saved in your own browser, like everything else.
+- **Calmer motion:** if your device asks for reduced motion, the graphics appear without animating.
+
+All of the material was written for this site, and the exam facts link to ISC2's own pages, which take precedence.
 
 ---
 
